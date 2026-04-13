@@ -1,0 +1,270 @@
+
+<!--the box model 2/2-->
+
+<div class="card">
+  <h2>My Favorite Place</h2>
+  <p>Peaceful park, morning walks and sunshine.</p>
+</div>
+
+<br>
+
+<!--the box model 3/4-->
+
+<div class="card">
+  <h2>Centered Card</h2>
+  <p>This entire box - and its text - are perfectly centered.</p>
+</div>
+
+<br>
+
+<!--Mini Project Profile Card 4/4-->
+
+<div class="card">
+  <img src="https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/649691550_27313069354948494_796831527653509126_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_ohc=lw9Qg2enSmMQ7kNvwEJYtN3&_nc_oc=AdpDmMuRYCiFj-zms2ddmKPZMu-hI9tWPdPpXJmuxjSZu6PdLK7ToOu-8Vx_TcuTr6w&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=NVM3u97I0yHhoj3i7p2uZw&_nc_ss=7a3a8&oh=00_AfxMII32iR15kN-uw-b6sJayIaASHf5DBnXv9YoivruJUA&oe=69D0B020" alt="Profile photo">
+  <h2>Jennifer Erving</h2>
+  <p>Frontend Developer</p>
+  <p>Passionate about creating clean, user-friendly interfaces.</p>
+</div>
+
+<br>
+<!--1/3 color equals emotion-->
+
+<h1>Welcome to My Page</h1>
+<p>This is where color meets emotion.</p>
+
+<br>
+<!--2/3 fonts with personality-->
+
+<h1>Frontend Simplified</h1>
+<p>Learn to design and code with clarity and confidence.</p>
+<a href="#">Start Learning</a>
+
+<br>
+
+<!--3/3 MiniProject Shape the text-->
+
+<div class="poster">
+  <h1>"Programming isn't about what you know; it's about what you can figure out." </h1>
+  <p>- Chris Pine</p>
+</div>
+
+<br>
+
+<!--1/3 Selectors-->
+
+<h1>Frontend Simplified</h1>
+<p class="note">Learn to style with confidence.</p>
+<p id="special">This one's unique.</p>
+
+<br>
+
+<!--2/3 BEM Organized Styling-->
+
+<div class="card card--dark"
+  <h2 class="card__title">Frontend Simplified</h2>
+  <p class="card__description">Learn to write clean, organized CSS.</p>
+  <button class="card__button card__button--large">Start Now</button>
+</div>
+
+<br>
+
+<!--3/3 MP Style Component-->
+
+<div class="plan plan--highlighted">
+  <h2 class="plan__title">Free Plan</h2>
+  <p class="plan__price">$0<span>/month</span></p>
+
+  <ul class="plan__features">
+    <li class="plan__feature">Limited Projects</li>
+    <li class="plan__feature">Working One on One</li>
+    <li class="plan__feature">Availabe Support</li>
+  </ul>
+
+  <button class="plan__button">Get Started</button>
+</div>
+<br>
+<div class="plan plan--highlighted">
+  <h2 class="plan__title">Pro Plan</h2>
+  <p class="plan__price">$19<span>/month</span></p>
+
+  <ul class="plan__features">
+    <li class="plan__feature">Unlimited Projects</li>
+    <li class="plan__feature">Team Collaboration</li>
+    <li class="plan__feature">Priority Support</li>
+  </ul>
+
+  <button class="plan__button">Get Started</button>
+</div>
+
+<br>
+
+<!--1/4 flexbox basics+ direction-->
+
+<div class="container">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+</div>
+
+<br>
+
+<!--2/4 Align & Distribute-->
+
+<div class="container">
+  <div class="item">A</div>
+  <div class="item">B</div>
+  <div class="item">C</div>
+</div>
+
+<br>
+
+<!--3/4 Wrap Gap & Order-->
+
+<div class="container">
+  <div class="item">1</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+  <div class="item">4</div>
+  <div class="item">5</div>
+</div>
+
+<br>
+
+<!--4/4 MP Flex Gallery+Nav-->
+
+<nav class="navbar">
+  <h1 class="navbar__logo">FES</h1>
+  <div class="navbar__links">
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<section class="gallery">
+  <div class="card">
+    <img src="https://via.placeholder.com/250x150" alt="Card 1">
+    <h2>Project One</h2>
+    <p>Clean and minimal layout.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250x150" alt="Card 2">
+    <h2>Project Two</h2>
+    <p>Flexible and responsive design.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/250x150" alt="Card 3">
+    <h2>Project Three</h2>
+    <p>Built using Flexbox principles.</p>
+  </div>
+</section>
+<button id="toggle-dark-mode">Toggle Dark Mode</button>
+
+<script>
+    const toggleButton = document.getElementById('toggle-dark-mode');
+    toggleButton.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+    });
+</script> 
+
+
+<br>
+
+<!--1/4 From Normal Flow to Relative+Absolute-->
+
+<div class="card">
+  <img src="https://via.placeholder.com/250x150" alt="Product">
+  <span class="badge">SALE</span>
+</div>
+
+<br> 
+
+<!--2/4 Overflow & Z-index-->
+
+<div class="card">
+  <img src="https://via.placeholder.com/250x150" alt="Product">
+  <div class="overlay">SALE</div>
+</div>
+
+<br>
+
+<!--3/4 Pseudo-Classes & Pseudo-Elements-->
+
+<button class="cta">Click Me</button>
+
+<br>
+
+<!--4/4 MP Building UI Components-->
+
+<div class="modal">
+  <h2>Welcome!</h2>
+  <p>This is your first modal window.</p>
+  <button>Close</button>
+</div>
+
+<div class="tooltip-container">
+  <button>Hover me</button>
+  <span class="tooltip">I'm a tooltip!</span>
+</div>
+
+<nav class="menu">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<br>
+
+<!--1/4 Responsive Design-->
+
+<div class="container">
+  <div class="card">
+    <h3>Card One</h3>
+    <p>This card adjusts based on screen size.</p>
+  </div>
+
+  <div class="card">
+    <h3>Card Two</h3>
+    <p>Try resizing the browser window.</p>
+  </div>
+
+  <div class="card">
+    <h3>Card Three</h3>
+    <p>Responsive design in action.</p>
+  </div>
+</div>
+
+<br>
+
+<!--2/4 Animations with Keyframes-->
+
+<div class="banner">
+  <h2>I Love Kim</h2>
+  <p>This banner animates when the page loads.</p>
+</div>
+
+<!--3//4 Motion with Animation-->
+
+<div class="box">
+  <p>Hello motion 👋</p>
+</div>
+
+<br>
+
+<!--4/4 MP Responsive Banner-->
+
+<section class="banner">
+  <div class="banner__content">
+    <h1>Build Your Future</h1>
+    <p>Join thousands of learners growing their coding skills.</p>
+    <button>Get Started</button>
+  </div>
+</section>
+
+
+<!--Module 3-->
+<!--1/4 Create your first Repo-->
+
